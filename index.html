@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Does Party Control Affect Legislative Output?</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Does Party Control Affect Legislative Output?</h1>
+        <p>
+            The goal of democracy is to ensure that the will of the people is reflected in the decisions made by their elected representatives. As it has remained for many years, the United States political system is dominated by two parties: Democrats and Republicans, which represent two different sets of values and priorities. 
+
+        </p>
+        <br>
+        <p>
+            The President of the United States is often the indicator of which set of values will be upheld in terms of direct legal action, and it is commonly understood that the executive branch holds a lot of sway over what makes it into law or not. 
+        </p>
+        <br>
+        <p>
+            However, the US government is a complex series of checks and balances, and its not as simple as who is in the office of the President. Instead, the balance between the legislative and executive branch have a huge impact on what laws get passed or not.
+        </p>
+        <br>
+        <p>
+            The below visualization takes amount of bills passed per party each month with a highlight color representing the party in control of the executive branch.
+        </p>
+        <div id="vis">
+
+        <div id="executive-slot">
+
+        </div>
+
+        <div id="senate-slot"></div>
+
+        <div id="interactive-slot"></div>
+
+        </div>
+        <i>
+        <p class="notes">
+            Data: <a href="https://www.congress.gov/quick-search/legislation?congressGroups%5B0%5D=0&congresses%5B0%5D=106&congresses%5B1%5D=107&congresses%5B2%5D=108&legislationNumbers=&legislativeAction=115&representative=&senator=&sponsor=on&wordVariants=on&wordsPhrases=" target="_blank" rel="noopener">Congress.gov</a>
+            (Library of Congress), exported from a legislation search filtered to
+            "Became Law," 109th–119th Congresses. Months are based on the date a bill became law.
+            A bill's sponsor is not the only party behind it. Many laws are bipartisan, and
+            larger packages are credited to a single sponsor. The most recent ring is incomplete.
+            The data for which party controls the Senate, House, and Executive branch is from <a href="https://voteview.com/articles/data_help_parties" target="_blank" rel="noopener">Voteview.com</a>.
+            Use of generative AI tools to assist in the creation of this visualization is acknowledged. Project by Advait Gunja
+        </p>
+        </i>
+    </div>
+
+    <!-- Load D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+/* Reset default styles */
+* {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0px auto;
+    line-height: 1.8;
+}
+
+
+#vis {
+    position: relative;
+    margin: 1.5rem 0;
+}
+
+#vis svg {
+    margin: 2rem 0;
+    border: 1px solid #ccc; /*otherwise you can't see this part*/
+}
+
+#vis2 {
+    position: relative;
+    margin: 1.5rem 0;
+}
+
+#vis2 svg {
+    margin: 2rem 0;
+    border: 1px solid #ccc; /*otherwise you can't see this part*/
+}
+
+
+.labels {
+    paint-order: stroke;
+    stroke: #ffffffaa;
+    stroke-width: 3px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
